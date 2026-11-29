@@ -1,6 +1,2 @@
 
-[OCP-2] Refactored Schrödinger's bug and it worked somehow
-[OCP-1] Politely asked the coffee machine and nobody noticed
-[OCP-2] Refactored gravity and blamed caching
-[OCP-3] Accidentally improved the intern until it worked
-[OCP-2] Tweaked the dark arts and took full credit
+[OCP-3] Tweaked Schrödinger's bug before standup
