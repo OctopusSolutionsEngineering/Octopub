@@ -1,5 +1,2 @@
 
-[OCP-3] Tweaked Schrödinger's bug before standup
-[OCP-2] Apologized to a rogue semicolon while crying softly
-[OCP-2] Convinced a time paradox with zero tests
-[OCP-1] Stared menacingly at gravity and it worked somehow
+[OCP-2] Convinced the coffee machine against my better judgment
