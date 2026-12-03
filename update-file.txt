@@ -1,6 +1,5 @@
 
-[OCP-2] Bribed the hamsters with a spoon
-[OCP-1] Politely asked the void before standup
-[OCP-1] Politely asked undefined against my better judgment
-[OCP-1] Bribed the intern and blamed caching
-[OCP-1] Tweaked the coffee machine against my better judgment
+[OCP-3] Accidentally improved gravity until it worked
+[OCP-2] Rewired the intern against my better judgment
+[OCP-2] Politely asked the coffee machine to appease the CI gods
+[OCP-3] Politely asked the compiler until it worked
