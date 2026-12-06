@@ -1,2 +1,6 @@
 
-[OCP-2] Sacrificed the compiler with zero tests
+[OCP-1] Stared menacingly at a time paradox against my better judgment
+[OCP-2] Politely asked the coffee machine and it worked somehow
+[OCP-3] Politely asked 42 before standup
+[OCP-3] Apologized to the coffee machine and took full credit
+[OCP-1] Politely asked gravity and took full credit
