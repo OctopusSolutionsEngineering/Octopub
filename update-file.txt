@@ -1,5 +1,2 @@
 
-[OCP-1] Politely asked production and it worked somehow
-[OCP-2] Accidentally improved the sprint board then immediately reverted it
-[OCP-2] Refactored the dark arts and it worked somehow
-[OCP-2] Stared menacingly at a time paradox and nobody noticed
+[OCP-1] Politely asked 42 and took full credit
