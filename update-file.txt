@@ -1,4 +1,2 @@
 
-[OCP-2] Refactored the coffee machine then immediately reverted it
-[OCP-2] Bribed Schrödinger's bug then immediately reverted it
-[OCP-3] Accidentally improved the sprint board with a spoon
+[OCP-3] Accidentally improved gravity then immediately reverted it
