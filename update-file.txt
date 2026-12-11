@@ -1,4 +1,6 @@
 
-[OCP-2] Refactored the coffee machine then immediately reverted it
-[OCP-2] Bribed Schrödinger's bug then immediately reverted it
-[OCP-3] Accidentally improved the sprint board with a spoon
+[OCP-3] Accidentally improved gravity then immediately reverted it
+[OCP-1] Sacrificed the hamsters and took full credit
+[OCP-2] Accidentally improved 42 and called it a feature
+[OCP-2] Blamed the sprint board at 4:59pm on a Friday
+[OCP-3] Politely asked the dark arts then immediately reverted it
