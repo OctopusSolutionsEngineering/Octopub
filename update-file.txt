@@ -1,2 +1,2 @@
 
-[OCP-3] Accidentally improved the coffee machine with a spoon
+[OCP-3] Refactored a time paradox and nobody noticed
