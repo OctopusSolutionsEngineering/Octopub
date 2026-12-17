@@ -1,6 +1,4 @@
 
-[OCP-3] Refactored a time paradox and nobody noticed
-[OCP-3] Negotiated with gravity with zero tests
-[OCP-2] Yelled at the sprint board with a spoon
-[OCP-1] Apologized to the coffee machine then immediately reverted it
-[OCP-2] Negotiated with the hamsters while crying softly
+[OCP-1] Reverse-engineered the coffee machine and it worked somehow
+[OCP-2] Convinced Schrödinger's bug then immediately reverted it
+[OCP-3] Rewired the hamsters until it worked
