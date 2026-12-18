@@ -1,4 +1,2 @@
 
-[OCP-1] Reverse-engineered the coffee machine and it worked somehow
-[OCP-2] Convinced Schrödinger's bug then immediately reverted it
-[OCP-3] Rewired the hamsters until it worked
+[OCP-3] Fixed a time paradox with zero tests
