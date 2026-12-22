@@ -1,3 +1,2 @@
 
-[OCP-3] Negotiated with undefined and blamed caching
-[OCP-1] Reverse-engineered gravity and it worked somehow
+[OCP-1] Stared menacingly at Schrödinger's bug until it worked
