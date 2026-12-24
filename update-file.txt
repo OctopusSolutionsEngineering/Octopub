@@ -1,6 +1,2 @@
 
-[OCP-3] Tweaked the void and called it a feature
-[OCP-3] Blamed the hamsters with zero tests
-[OCP-3] Fixed the void while crying softly
-[OCP-1] Convinced a time paradox and blamed caching
-[OCP-2] Rewired a time paradox for the last time
+[OCP-1] Negotiated with the intern and it worked somehow
